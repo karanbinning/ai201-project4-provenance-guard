@@ -1,0 +1,11 @@
+# Secrets — never commit
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local database / runtime artifacts
+*.db
+*.sqlite3
